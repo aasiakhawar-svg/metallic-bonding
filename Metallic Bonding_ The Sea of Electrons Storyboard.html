@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Metallic Bonding: The Sea of Electrons Storyboard</title>
+<meta name="claude:search" content="Animated narrated storyboard for IGCSE chemistry students on metallic bonding: metal atoms release outer electrons, positive ions sit in a sea of delocalised electrons, and this explains electrical and heat conduction, malleability and high melting points. Designed by Aasia Khawar.">
+<style>
+:root{--bg:#fff7ed;--card:#fff;--ink:#1e293b;--mut:#475569;--hd:#1e3a8a;--or:#f97316;--tl:#0d9488;--kp:#fef3c7;--kpb:#f59e0b;--line:#e2e8f0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f172a;--card:#1e293b;--ink:#f1f5f9;--mut:#cbd5e1;--hd:#1e40af;--kp:#422006;--line:#334155}}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{background:linear-gradient(120deg,var(--hd),#7c3aed 60%,var(--or));color:#fff;text-align:center;padding:14px 12px}
+header h1{margin:0;font-size:1.25rem}header .by{font-size:1rem;font-weight:700;letter-spacing:.5px}
+header .q{font-style:italic;font-size:.9rem;margin-top:4px;opacity:.95}
+main{max-width:860px;margin:0 auto;padding:12px}
+.sc{display:none}.sc.on{display:block;animation:fi .5s}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+.tag{display:inline-block;background:var(--or);color:#fff;border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:700}
+h2{margin:6px 0 8px;color:var(--hd)}@media(prefers-color-scheme:dark){h2{color:#93c5fd}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:8px;margin-bottom:10px}
+svg{width:100%;height:auto;display:block}
+ol.st{list-style:none;padding:0;margin:0}
+ol.st li{background:var(--card);border-left:6px solid var(--tl);border-radius:10px;padding:8px 10px;margin:6px 0;opacity:0;animation:fi .6s forwards;font-size:.98rem;line-height:1.45}
+ol.st li:nth-child(1){animation-delay:.4s}ol.st li:nth-child(2){animation-delay:1.6s}ol.st li:nth-child(3){animation-delay:2.8s}ol.st li:nth-child(4){animation-delay:4s}ol.st li:nth-child(5){animation-delay:5.2s}
+.kp{background:var(--kp);border:2px dashed var(--kpb);border-radius:12px;padding:8px 10px;margin:8px 0;font-size:.95rem}
+.kp b:first-child{color:#b45309}
+.eq{font-size:1.15rem;font-weight:700;text-align:center;background:#ede9fe;color:#4c1d95;border-radius:10px;padding:8px;margin:8px 0}
+.g4{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g4 div{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:4px;text-align:center;font-size:.85rem}
+.yes{color:#15803d;font-weight:700}.no{color:#b91c1c;font-weight:700}
+nav{position:sticky;bottom:0;background:var(--card);border-top:2px solid var(--line);display:flex;justify-content:center;align-items:center;gap:10px;padding:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+button{background:var(--hd);color:#fff;border:0;border-radius:24px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer}
+button:disabled{opacity:.35}
+#dots{display:flex;gap:6px}#dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}#dots i.on{background:var(--or)}
+footer{text-align:center;font-size:.8rem;color:var(--mut);padding:6px 0 14px}
+.p{animation:dr 3s ease-in-out infinite alternate}
+@keyframes dr{to{transform:translate(var(--dx),var(--dy))}}
+.v{animation:vb .4s linear infinite alternate}@keyframes vb{to{transform:translate(1.5px,1.5px)}}
+.el{animation:ef 1.4s linear infinite}@keyframes ef{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.melt{animation:ml 7s ease-in-out infinite}@keyframes ml{0%,25%{transform:none}50%,85%{transform:translate(var(--dx),var(--dy))}100%{transform:none}}
+.glow{animation:gl 1s ease-in-out infinite alternate}@keyframes gl{from{opacity:.25}to{opacity:1}}
+.fl{animation:fk .35s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes fk{to{transform:scaleY(1.3)}}
+.bb{animation:bu 2.4s linear infinite}@keyframes bu{from{transform:translateY(0);opacity:1}to{transform:translateY(-110px);opacity:0}}
+.pbm{animation:pm 3s linear infinite}@keyframes pm{0%{transform:translate(0,0);opacity:0}30%{opacity:1}100%{transform:translate(0,70px);opacity:1}}
+/* cathode */
+.ci{animation:ci 6s linear infinite}
+@keyframes ci{0%{transform:translate(0,0);opacity:0}8%{opacity:1}48%,62%{transform:translate(var(--tx),0)}100%{transform:translate(var(--tx),95px)}}
+.fo{animation:fo 6s linear infinite}@keyframes fo{0%,52%{opacity:1}58%,100%{opacity:0}}
+.fn{animation:fn 6s linear infinite}@keyframes fn{0%,52%{opacity:0}58%,100%{opacity:1}}
+.ce{animation:ce 6s linear infinite}@keyframes ce{0%{transform:translate(0,0);opacity:1}46%{transform:translate(0,115px);opacity:1}48%,100%{transform:translate(0,115px);opacity:0}}
+/* anode */
+.ba{animation:ba 6s linear infinite}
+@keyframes ba{0%{transform:translate(0,0);opacity:0}8%{opacity:1}45%{transform:translate(68px,0)}58%{transform:translate(68px,var(--m))}100%{transform:translate(68px,calc(var(--m) - 120px));opacity:0}}
+.ae{animation:ae 6s linear infinite}@keyframes ae{0%,44%{opacity:0;transform:translate(0,0)}46%{opacity:1}90%{transform:translate(0,-125px);opacity:1}100%{transform:translate(0,-125px);opacity:0}}
+.mi{animation:mi 3.5s linear infinite}@keyframes mi{from{transform:translateX(var(--a))}to{transform:translateX(var(--b))}}
+
+.nar{background:var(--card);border:2px solid var(--tl);border-radius:14px;padding:8px 10px;margin-bottom:10px}
+.nar label{font-size:.85rem;margin-left:8px}.lb{background:var(--tl);padding:8px 16px;font-size:.95rem}
+.tr{font-size:.92rem;line-height:1.7;color:var(--mut);margin:6px 0 0}.tr span.hl{background:#fde68a;color:#1e293b;border-radius:4px}
+.zi{animation:zi 6s linear infinite}@keyframes zi{0%{transform:translate(0,0);opacity:0}8%{opacity:1}45%,70%{transform:translate(-285px,0)}100%{transform:translate(-285px,80px);opacity:0}}
+.zb{animation:zb 6s linear infinite}@keyframes zb{0%{transform:translate(0,0);opacity:0}8%{opacity:1}44%{transform:translate(328px,0)}58%{transform:translate(328px,var(--m))}100%{transform:translate(328px,calc(var(--m) - 140px));opacity:0}}
+.k1{animation:k1 6s linear infinite}@keyframes k1{0%,51%{opacity:1}52%,100%{opacity:0}}
+.k2{animation:k2 6s linear infinite}@keyframes k2{0%,51%{opacity:0}52%,59%{opacity:1}60%,100%{opacity:0}}
+.k3{animation:k3 6s linear infinite}@keyframes k3{0%,59%{opacity:0}60%,100%{opacity:1}}
+.kc{animation:kc 6s linear infinite}@keyframes kc{0%,59%{fill:#64748b}60%,100%{fill:#cbd5e1}}
+.a1{animation:a1 6s linear infinite}@keyframes a1{0%,45%{opacity:1}46%,100%{opacity:0}}
+.a2{animation:a2 6s linear infinite}@keyframes a2{0%,45%{opacity:0}46%,100%{opacity:1}}
+.ac{animation:ac 6s linear infinite}@keyframes ac{0%,45%{fill:#f97316}46%,100%{fill:#92400e}}
+.j1{animation:j1 6s linear infinite}@keyframes j1{0%,45%{opacity:0;transform:none}46%{opacity:1}52%{opacity:1;transform:translate(26px,8px)}53%,100%{opacity:0;transform:translate(26px,8px)}}
+.j2{animation:j2 6s linear infinite}@keyframes j2{0%,53%{opacity:0;transform:none}54%{opacity:1}60%{opacity:1;transform:translate(26px,-12px)}61%,100%{opacity:0;transform:translate(26px,-12px)}}
+.c1{animation:c1 6s linear infinite}@keyframes c1{0%,44%{opacity:1}45%,100%{opacity:0}}
+.c2{animation:c2 6s linear infinite}@keyframes c2{0%,44%{opacity:0}45%,60%{opacity:1}61%,100%{opacity:0}}
+.c3{animation:c3 6s linear infinite}@keyframes c3{0%,60%{opacity:0}61%,100%{opacity:1}}
+.ev1{animation:e1 6s linear infinite}@keyframes e1{0%,45%{opacity:0}46%,91%{opacity:1}93%,100%{opacity:0}}
+.ev2{animation:e2 6s linear infinite}@keyframes e2{0%,51%{opacity:0}52%,96%{opacity:1}98%,100%{opacity:0}}
+
+.sh{transform-box:fill-box;transform-origin:center;animation:sh 6s linear infinite}@keyframes sh{0%,40%{transform:none;fill:#fde68a}46%,100%{transform:scale(.72);fill:#f59e0b}}
+.ex{animation:ex 6s linear infinite}@keyframes ex{0%,20%{transform:none}45%,100%{transform:translate(var(--ex),var(--ey))}}
+.sl{animation:sl 5s ease-in-out infinite}@keyframes sl{0%,15%{transform:none}45%,70%{transform:translateX(46px)}100%{transform:none}}
+.tt{animation:tt 5s linear infinite}@keyframes tt{0%,40%{opacity:0}45%,70%{opacity:1}75%,100%{opacity:0}}
+</style></head><body>
+<header><div class="by">✨ Designed by Aasia Khawar ✨</div><h1>🧲 Metallic Bonding: The Sea of Electrons</h1><div class="q">“To do your best and not to compete with others.”</div></header>
+<main id="m"></main>
+<nav><button id="pv">◀ Back</button><div id="dots"></div><button id="nx">Next ▶</button></nav>
+<footer>Edexcel iGCSE Chemistry (4CH1), Chemistry only · © Aasia Khawar</footer>
+<script>
+const R=(a,b)=>a+Math.random()*(b-a);
+const io=(x,y,t,c='p')=>{const p=t=='p';return `<g class="${c}" style="--dx:${R(-40,40)}px;--dy:${R(-28,28)}px;animation-delay:-${R(0,3).toFixed(1)}s"><circle cx="${x}" cy="${y}" r="${p?15:11}" fill="${p?'#64748b':'#f97316'}"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${p?'2+':'−'}</text></g>`};
+const em=(x,y,c='')=>`<g class="${c}"><circle cx="${x}" cy="${y}" r="6" fill="#2563eb"/><text x="${x}" y="${y+3}" text-anchor="middle" font-size="8" fill="#fff" font-weight="700">e⁻</text></g>`;
+const T=(x,y,s,c='#1e293b',z=13,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${z}" font-weight="700" fill="${c}">${s}</text>`;
+const li=a=>`<ol class="st">${a.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const kp=t=>`<div class="kp"><b>🔑 Key point: </b>${t}</div>`;
+const eg=(x,y,a=14,b=10)=>`<g class="p" style="--dx:${R(-a,a).toFixed(0)}px;--dy:${R(-b,b).toFixed(0)}px;animation-delay:-${R(0,3).toFixed(1)}s"><circle cx="${x}" cy="${y}" r="6" fill="#2563eb"/><text x="${x}" y="${y+3}" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">e⁻</text></g>`;
+const mi=(x,y,l='+',c='',f='#f59e0b')=>`<g class="${c}"><circle cx="${x}" cy="${y}" r="15" fill="${f}"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${l}</text></g>`;
+const cap=(c,t,col)=>`<text class="${c}" x="300" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="${col}">${t}</text>`;
+let lat='',gap='';
+for(let r=0;r<3;r++)for(let c=0;c<6;c++)lat+=mi(120+c*72,120+r*70,'+','v');
+for(let r=0;r<2;r++)for(let c=0;c<5;c++)gap+=eg(156+c*72,155+r*70);
+let rod='';for(let r=0;r<2;r++)for(let c=0;c<8;c++)rod+=mi(125+c*50,160+r*40,'+','v').replace('r="15"','r="12"');
+let hot='';for(let r=0;r<2;r++)for(let c=0;c<8;c++)hot+=`<g class="v" style="animation-duration:${(.12+c*.06).toFixed(2)}s"><circle cx="${145+c*50}" cy="${160+r*40}" r="12" fill="#f59e0b"/><text x="${145+c*50}" y="${164+r*40}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">+</text></g>`;
+const panel=(x0,ionic)=>{let o='';for(let r=0;r<3;r++){let row='';for(let c=0;c<5;c++){const p=(r+c)%2==0||!ionic;row+=mi(x0+c*46,110+r*50,p?'+':'−','',p?'#f59e0b':'#22c55e').replace('r="15"','r="16"')}o+=r==0?`<g class="sl">${row}</g>`:row}return o};
+let sea='';for(let r=0;r<2;r++)for(let c=0;c<4;c++)sea+=eg(67+c*46,135+r*50,6,6);
+const S=[
+`<span class="tag">Scene 1</span><h2>Metals are everywhere!</h2><div class="card"><svg viewBox="0 0 600 240"><rect width="600" height="240" rx="14" fill="#ecfeff"/>${T(300,38,'Why can metals do all these amazing things?','#0f766e',18)}${[['🔌',120,'conduct electricity'],['🍳',300,'conduct heat'],['🔩',480,'bend and be shaped']].map(([e,x,t],i)=>`<g class="p" style="--dx:0px;--dy:-12px;animation-delay:-${i*.7}s"><text x="${x}" y="120" text-anchor="middle" font-size="52">${e}</text></g>${T(x,165,t,'#7c3aed',14)}`).join('')}${T(300,215,'The secret is how their particles are held together: metallic bonding','#c2410c',14)}</svg></div>
+${li(['Copper wires carry electricity, steel pans carry heat, and iron can be hammered into shape.','All of these come from <b>one idea</b>: the structure of a metal.','<b>Chemistry only</b> topic. By the end you will describe metallic bonding and use it to explain properties.'])}`,
+
+`<span class="tag">Scene 2</span><h2>Step 1: metal atoms let go of outer electrons</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#fff7ed"/>${[0,1,2,3].map(i=>{const x=100+i*135,y=150,ey=i%2?62:-62;return `<g transform="translate(${x} ${y})"><circle class="sh" r="34" fill="#fde68a" stroke="#d97706" stroke-width="2"/><text class="a1" text-anchor="middle" y="6" font-size="18" font-weight="700" fill="#92400e">Na</text><text class="a2" text-anchor="middle" y="6" font-size="14" font-weight="700" fill="#fff">Na⁺</text></g><g transform="translate(${x+34} ${y})"><g class="ex" style="--ex:68px;--ey:${ey}px"><g class="p" style="--dx:8px;--dy:8px"><circle r="7" fill="#2563eb"/><text y="3" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">e⁻</text></g></g></g>`}).join('')}
+${cap('c1','① a sodium atom has just 1 outer electron','#0f766e')}${cap('c2','② it lets go: the atom becomes a smaller + ion','#7c3aed')}${cap('c3','③ the freed electrons wander between the ions','#b45309')}</svg></div>
+${li(['Metal atoms have only <b>1 to 3 electrons</b> in their outer shell.','They lose these outer electrons easily, so each atom becomes a <b>positive ion</b> (Na → Na⁺).','The ion is <b>smaller</b> than the atom because the outer shell has gone.','The released electrons are no longer tied to one atom. We call them <b>delocalised</b>.'])}${kp('Delocalised means “not fixed to one atom”: the electron is free to move through the whole metal.')}`,
+
+`<span class="tag">Scene 3</span><h2>Step 2: the metallic structure</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#f0f9ff"/><rect x="85" y="80" width="430" height="225" rx="14" fill="#bfdbfe" opacity=".6"/>${lat}${gap}${T(300,66,'sea of delocalised electrons: free to move','#1d4ed8',13)}${T(300,322,'positive ions in a regular lattice: they only vibrate','#b45309',13)}${T(555,200,'+ ⇄ −','#7c3aed',20)}${T(555,225,'attract','#7c3aed',11)}</svg></div>
+${li(['The <b>positive ions</b> sit in a regular pattern called a <b>lattice</b>. They vibrate but stay in place.','The <b>electrons</b> drift all around them like a sea.','Positive ions and negative electrons <b>attract each other</b> strongly. This <b>electrostatic attraction</b> holds the metal together.'])}${kp('<b>Metallic bond</b> = the strong attraction between the positive metal ions and the delocalised electrons.')}`,
+
+`<span class="tag">Scene 4</span><h2>Why metals conduct electricity</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#f8fafc"/><rect x="100" y="135" width="400" height="90" rx="14" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>${rod}
+<path d="M270 30H60V180H100M500 180H540V30H330" fill="none" stroke="#b45309" stroke-width="4"/><rect x="270" y="14" width="60" height="32" rx="5" fill="#16a34a"/>${T(300,35,'6 V','#fff',14)}${T(280,10,'−','#dc2626',16)}${T(320,10,'+','#16a34a',16)}<circle cx="440" cy="30" r="15" fill="#fde047" stroke="#b45309" stroke-width="3" class="glow"/>
+<g fill="#2563eb"><polygon points="150,30 162,24 162,36"/><polygon points="60,112 54,100 66,100"/><polygon points="300,252 288,246 288,258"/><polygon points="540,100 534,112 546,112"/><polygon points="392,30 404,24 404,36"/></g>
+${[0,1,2,3,4].map(i=>`<circle r="6" fill="#2563eb"><animateMotion dur="9s" begin="-${i*1.8}s" repeatCount="indefinite" path="M270 30H60V180H540V30H330"/></circle>`).join('')}
+${T(300,290,'electrons flow from − to + through the sea','#1d4ed8',14)}${T(300,314,'the + ions stay in place; only electrons move','#b45309',13)}</svg></div>
+${li(['The wire is connected to a battery. The <b>negative terminal pushes electrons</b> into the metal.','Delocalised electrons are <b>free to move</b>, so they flow through the metal towards the positive terminal.','The <b>ions do not move</b>. Electrons carry the charge, so the bulb lights.'])}${kp('Metals conduct because of <b>delocalised electrons</b>, not because ions move.')}`,
+
+`<span class="tag">Scene 5</span><h2>Why metals can be hammered and bent</h2><div class="card"><svg viewBox="0 0 600 330"><rect width="600" height="330" rx="14" fill="#fefce8"/><rect x="20" y="85" width="260" height="170" rx="10" fill="#bfdbfe" opacity=".6"/>${sea}${panel(44,0)}${panel(344,1)}${T(150,60,'METAL','#b45309',15)}${T(440,60,'IONIC CRYSTAL','#15803d',15)}${T(300,90,'🔨 force pushes the top layer →','#475569',12)}
+<text class="tt" x="150" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">✔ layers slide, the sea still holds them</text><text class="tt" x="440" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">✘ + meets +, repel: it shatters 💥</text></svg></div>
+${li(['A metal’s layers of ions can <b>slide over each other</b> when force is applied.','The sea of electrons <b>moves with them</b>, so the ions are still attracted to it and the metal does not break.','This makes metals <b>malleable</b> (hammered into shape) and <b>ductile</b> (drawn into wires).','In an ionic crystal, sliding puts like charges side by side. They repel and the crystal <b>shatters</b>.'])}${kp('The metallic bond is <b>non-directional</b>: it works in every direction, so it keeps holding after layers slide.')}`,
+
+`<span class="tag">Scene 6</span><h2>Heat conduction and melting point</h2><div class="card"><svg viewBox="0 0 600 330"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fecaca"/><stop offset="1" stop-color="#dbeafe"/></linearGradient></defs><rect width="600" height="330" rx="14" fill="#fff7ed"/><rect x="120" y="125" width="400" height="110" rx="14" fill="url(#hg)" stroke="#94a3b8" stroke-width="3"/>${hot}${[0,1,2].map(i=>`<path class="fl" d="M${70+i*18} 250q-9-14 0-30q9 14 0 30" fill="#ef4444" style="animation-delay:-${i*.12}s"/>`).join('')}${T(85,275,'🔥 heat','#b91c1c',12)}
+${[0,1,2,3,4,5].map(i=>`<g class="el" style="animation-delay:-${i*.25}s">${em(150+i*65,180)}</g>`).join('')}${[0,1,2].map(i=>`<circle r="7" fill="#ef4444"><animateMotion dur="3s" begin="-${i}s" repeatCount="indefinite" path="M130 110H510"/></circle>`).join('')}<polygon points="515,110 503,104 503,116" fill="#ef4444"/>${T(300,95,'heat energy travels quickly →','#b91c1c',13)}${T(300,272,'hot end: ions vibrate hard; fast electrons pass the energy along','#1d4ed8',12)}</svg></div>
+${li(['<b>Heat:</b> the hot end makes ions vibrate more. The <b>fast-moving electrons</b> carry that energy through the metal, so metals conduct heat well.','<b>Melting point:</b> the metallic bond is strong, so <b>lots of energy</b> is needed to separate the ions. Most metals have high melting points.','More outer electrons and a higher ion charge mean a <b>stronger</b> attraction.'])}<div class="g4"><div><b>Sodium</b><br>1 electron per atom, Na⁺<br>m.p. 98 °C</div><div><b>Magnesium</b><br>2 electrons per atom, Mg²⁺<br>m.p. 650 °C</div></div>${kp('Mg has a <b>higher melting point</b> than Na because Mg²⁺ ions and twice as many delocalised electrons give a stronger attraction.')}`,
+
+`<span class="tag">Scene 7</span><h2>Summary: one structure, many properties</h2><div class="card"><svg viewBox="0 0 600 150"><rect width="600" height="150" rx="14" fill="#ede9fe"/>${T(300,40,'Metallic bond','#4c1d95',20)}${T(300,70,'attraction between positive metal ions and delocalised electrons','#4c1d95',13)}${[0,1,2,3,4,5,6].map(i=>mi(110+i*63,115,'+','v')).join('')}${[0,1,2,3,4,5].map(i=>eg(141+i*63,95,8,6)).join('')}</svg></div>
+<div class="g4"><div>⚡ <b>Conducts electricity</b><br>delocalised electrons carry charge</div><div>🔥 <b>Conducts heat</b><br>electrons pass energy on quickly</div><div>🔨 <b>Malleable and ductile</b><br>layers slide, sea keeps them bonded</div><div>🧱 <b>High melting point</b><br>strong attraction needs much energy</div></div>
+${kp('<b>Exam wording:</b> say “<b>delocalised electrons</b>” and “<b>positive ions</b>”. Never say “free ions” or “atoms with electrons”. When explaining, name the particle that moves.')}${li(['<b>Check yourself:</b> why does magnesium conduct electricity but solid sodium chloride does not?','Answer: magnesium has delocalised electrons that are free to move. In solid sodium chloride the ions are locked in the lattice.'])}`
+];
+const N=["Welcome! Metals can carry electricity, carry heat, and be hammered into shape. All of this comes from one idea, the way the particles in a metal are held together. This is called metallic bonding. Let us find out how it works, step by step.",
+"First, look at the metal atoms. A sodium atom has just one electron in its outer shell. It lets this electron go very easily. When it does, the atom becomes a positive ion, and it gets smaller. The electron that was released is not tied to any one atom. We say it is delocalised, which means it is free to wander through the metal.",
+"Now see the whole structure. The positive ions sit in a regular pattern called a lattice. They only vibrate in their places. Between them is a sea of delocalised electrons, moving all around. Positive and negative attract, so the ions and the electrons pull on each other strongly. This strong electrostatic attraction is the metallic bond.",
+"Why do metals conduct electricity? The battery pushes electrons into the metal from the negative terminal. The delocalised electrons are free to move, so they flow through the metal towards the positive terminal. The blue arrows show the direction. The positive ions do not move. Only the electrons carry the charge, and the bulb lights up.",
+"Why can metals be hammered and bent? When a force is applied, the layers of ions slide over each other. The sea of electrons moves with them, so the ions are still held by the attraction, and the metal does not break. That is why metals are malleable and ductile. In an ionic crystal, sliding puts positive ions next to positive ions. They repel, and the crystal shatters.",
+"Heat and melting point. When one end is heated, the ions vibrate harder, and the fast moving electrons carry the energy along the metal. So metals conduct heat well. The metallic bond is strong, so a lot of energy is needed to pull the ions apart. That gives most metals high melting points. Magnesium melts at a higher temperature than sodium, because it has two outer electrons and forms a two plus ion, so the attraction is stronger.",
+"Let us summarise. A metal is a lattice of positive ions in a sea of delocalised electrons. The attraction between them is the metallic bond. This explains why metals conduct electricity and heat, why they can be shaped, and why they have high melting points. In the exam, always name the particles: delocalised electrons and positive ions."];
+const nar=i=>`<div class="nar"><button class="lb" onclick="play(${i})">🔊 Listen to the explanation</button><label><input type="checkbox"> slower</label><p class="tr">${N[i].match(/[^.]+\./g).map(x=>`<span>${x.trim()} </span>`).join('')}</p></div>`;
+const m=document.getElementById('m'),d=document.getElementById('dots');let n=0,cur=-1;
+m.innerHTML=S.map((s,i)=>`<section class="sc">${nar(i)}${s}</section>`).join('');
+d.innerHTML=S.map(()=>'<i></i>').join('');
+const sc=[...m.children],ds=[...d.children],ss=window.speechSynthesis;
+function stop(){cur=-1;if(ss)ss.cancel();document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));document.querySelectorAll('.lb').forEach(b=>b.textContent='🔊 Listen to the explanation')}
+function play(i){if(!ss){alert('Sorry, this browser cannot read aloud. Please read the highlighted text.');return}if(cur==i){stop();return}stop();cur=i;const sp=[...sc[i].querySelectorAll('.tr span')],sl=sc[i].querySelector('input').checked;sc[i].querySelector('.lb').textContent='⏹ Stop';let k=0;
+(function nx(){if(cur!=i||k>=sp.length){if(cur==i)stop();return}sp.forEach(x=>x.classList.remove('hl'));sp[k].classList.add('hl');const u=new SpeechSynthesisUtterance(sp[k].textContent);u.lang='en-GB';u.rate=sl?.7:.9;u.onend=()=>{k++;nx()};u.onerror=()=>stop();ss.speak(u)})()}
+function go(i){stop();n=Math.max(0,Math.min(S.length-1,i));sc.forEach((e,k)=>e.classList.toggle('on',k==n));ds.forEach((e,k)=>e.classList.toggle('on',k==n));pv.disabled=n==0;nx.disabled=n==S.length-1;scrollTo(0,0)}
+pv.onclick=()=>go(n-1);nx.onclick=()=>go(n+1);
+addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(n+1);if(e.key=='ArrowLeft')go(n-1)});
+go(0);
+</script></body></html>
